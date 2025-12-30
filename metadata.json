@@ -1,0 +1,5 @@
+{
+  "name": "Fantasy Hero Forge",
+  "description": "An interactive fantasy character generator that uses Gemini AI to create unique names, classes, backstories, and portraits.",
+  "requestFramePermissions": []
+}
